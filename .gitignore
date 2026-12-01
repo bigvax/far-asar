@@ -1,0 +1,12 @@
+/far-asar.exe
+*.o
+/dist/
+/build/
+__pycache__/
+*.py[cod]
+*.asar
+*.asar.unpacked/
+*.bak-*
+*.tmp
+*.far-asar.lock
+.far-asar-*/
